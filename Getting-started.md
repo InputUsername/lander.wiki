@@ -2,7 +2,6 @@ To get started with Lander, you'll first need to download the main program, `lan
 
 ## Setup
 To create a website, Lander needs a couple of special files and folders, to generate the site from. Luckily, Lander can create these necessary files and folders for you:
-
 ```
 $ lua lander.lua setup [directory]
 ```
@@ -13,6 +12,7 @@ given, the working directory will be used.
 ## Files and folders
 When you set up a site, the following directory structure is created in the
 target directory:
+```
 /
 |- _includes/
 |- _output/
@@ -21,6 +21,7 @@ target directory:
 |  |- post.html
 |- _posts/
 |- _config.lua
+```
 
 ### _includes
 The `_includes` directory contains HTML files that can be included in your main pages.
