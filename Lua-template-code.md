@@ -26,7 +26,7 @@ output. The include file is directly included, so includes cannot contain templa
 
 ### `config`
 The config variable that is set in `_config.lua` is available in every piece of template code.
-An example use of this is showing the site name in the `<title>` tags of a page.
+An example use of this is showing the site name in the `<title>` tags of a page. More about this in the next section ([the .
 
 ### `posts`
 In pages, that is, HTML files placed in the `_pages` directory, the special variable
@@ -36,3 +36,5 @@ in descending order (newest post first). Every element of the posts is a table
 describing the post. More info on the format of these tables in the next section.
 
 * The exception to this is the `_pages/post.html` file.
+
+Next section: [writing blog posts](https://github.com/InputUsername/Lander/wiki/Writing-blog-posts).
