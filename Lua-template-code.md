@@ -29,8 +29,8 @@ The config variable that is set in `_config.lua` is available in every piece of 
 An example use of this is showing the site name in the `<title>` tags of a page.
 
 ### `posts`
-In pages, that is, HTML files placed in the _pages directory, the special variable
-posts is available. This is a Lua array (table) containing the site's posts, parsed
-from the files in the _posts directory. The posts are ordered by their timestamp,
+In pages, that is, HTML files placed in the `_pages` directory, the special variable
+`posts` is available. This is a Lua array (table) containing the site's posts, parsed
+from the files in the `_posts` directory. The posts are ordered by their timestamp,
 in descending order (newest post first). Every element of the posts is a table
-describing the post. More info on the format of these tables later.
+describing the post. More info on the format of these tables in the next section.
