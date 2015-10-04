@@ -15,3 +15,5 @@ That way, you can navigate to your page by visiting `/somepage/` instead of `/so
 
 Note that most settings don't have any impact on the creation of your site. They
 can be placed here for easy reference later, in template code.
+
+Next section: [Lua template code](https://github.com/InputUsername/Lander/wiki/Lua-template-code)
