@@ -17,16 +17,16 @@ useful functions and variables that Lander provides:
 
 ### `echo(...)`
 Takes a variable number of arguments. Writes every argument to the output of the snippet.
-Note that functions like print() will write output to STDIN; this means that print()
-and friends won't output anything in your page! Use echo() for that.
+Note that functions like `print()` will write output to STDIN; this means that `print()`
+and friends won't output anything in your page! Use `echo()` for that.
 
 ### `include(file)`
-Includes <file> from the _includes directory. This basically writes it to the snippet's
+Includes a file from the `_includes` directory. This basically writes it to the snippet's
 output. The include file is directly included, so includes cannot contain template code.
 
 ### `config`
-The config variable that is set in _config.lua is available in every piece of template code.
-An example use of this is showing the site name in the <title> tags of a page.
+The config variable that is set in `_config.lua` is available in every piece of template code.
+An example use of this is showing the site name in the `<title>` tags of a page.
 
 ### `posts`
 In pages, that is, HTML files placed in the _pages directory, the special variable
