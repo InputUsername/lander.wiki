@@ -35,6 +35,6 @@ from the files in the `_posts` directory. The posts are ordered by their timesta
 in descending order (newest post first). Every element of the posts is a table
 describing the post. More info on the format of these tables in the next section.
 
-* The exception to this is the `_pages/post.html` file.
+\* The exception to this is the `_pages/post.html` file.
 
 Next section: [writing blog posts](https://github.com/InputUsername/Lander/wiki/Writing-blog-posts).
