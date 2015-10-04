@@ -1,5 +1,7 @@
 To get started with Lander, you'll first need to download the main program, `lander.lua`, and place it somewhere so that you can run it from the command line. Also download the Markdown library from `http://www.frykholm.se/files/markdown.lua` and place it somewhere so that it can be `require`d.
 
+Unfortunately, because this library only works with Lua 5.1, you will need this Lua version installed on your system.
+
 ## Setup
 To create a website, Lander needs a couple of special files and folders, to generate the site from. Luckily, Lander can create these necessary files and folders for you:
 ```
