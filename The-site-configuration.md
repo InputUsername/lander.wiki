@@ -13,4 +13,4 @@ somepage.html will be copied to the output directory as /somepage/index.html
 That way, you can navigate to your page by visiting /somepage/ instead of /somepage.html.
 
 Note that most settings don't have any impact on the creation of your site. They
-can be placed here and then simply referred to later, in template code.
+can be placed here for easy reference later, in template code.
