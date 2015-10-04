@@ -1,4 +1,4 @@
-The site configuration can be changed by editing _config.lua. By default,
+The site configuration can be changed by editing `_config.lua`. By default,
 it contains the following settings:
 ```lua
 {
