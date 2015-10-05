@@ -47,4 +47,6 @@ How this works exactly will be covered later.
 The configuration file, `_config.lua`, contains a Lua table in which the site configuration
 variables are stored. More info on how this works can be found in the next section.
 
+Before continuing, it might be useful to check out an example Lander site here: https://github.com/InputUsername/Lander/tree/master/example
+
 Next section: [the site configuration](https://github.com/InputUsername/Lander/wiki/The-site-configuration)
