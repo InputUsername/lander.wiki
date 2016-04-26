@@ -17,7 +17,7 @@ useful functions and variables that Lander provides:
 
 ### `echo(...)`
 Takes a variable number of arguments. Writes every argument to the output of the snippet.
-Note that functions like `print()` will write output to STDIN; this means that `print()`
+Note that functions like `print()` will write output to STDOUT; this means that `print()`
 and friends won't output anything in your page! Use `echo()` for that.
 
 ### `include(file)`
